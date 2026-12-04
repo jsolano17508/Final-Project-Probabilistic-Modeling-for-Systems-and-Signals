@@ -1,0 +1,5 @@
+Proyecto Modelamiento Probabilistico para sistemas y señales
+
+Lo que hizo andres:
+
+Hizo todas la etapas relacionadas a codigo Matlab desde la etapa 0 hasta la etapa 3, Uso un script maestro (Limpieza y Preparación del Dataset) para anular los datos que no cumplian con los criterios, generando un archivo excel llamado "Inventario_Arbolado_Cartagena_Limpio". En la etapad 1 uso estadística general para crear Caracterización Descriptiva y Grupos Poblacionales. Tal cual como se pide en el documento "Plan de Trabajo y Division de Roles" hizo las etapas 2 y 3 con lo que pedían.
